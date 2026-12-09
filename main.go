@@ -11,7 +11,7 @@ func main() {
 		panic(err)
 	}
 
-	totalSteps := day2.howManySteps(numbers)
+	totalSteps, err := day2.getMaxStepsFromInstructions(numbers)
 
 	fmt.Print("Total: ", totalSteps)
 }
